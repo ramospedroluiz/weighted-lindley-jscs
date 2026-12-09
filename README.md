@@ -8,6 +8,11 @@ lifetimes (in `analysis_scripts/fit_application.R`), simulation design, seeds,
 numerical summaries and diagnostic draws. Run the commands below from that
 directory. Use R >= 4.1. The original cluster used R 4.4.3 on Linux.
 
+These scripts are provided for replication. They include code prepared with
+OpenAI Codex assistance. The authors report that they independently implemented
+the analyses used for the accepted manuscript. Comparisons should use the
+numerical values in the published article as the reference.
+
 ## Reproduce the numerical tables and plots
 
 ```sh

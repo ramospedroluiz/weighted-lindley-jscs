@@ -1,0 +1,25 @@
+#!/bin/bash
+#PBS -N wl6_05
+#PBS -l select=1:ncpus=20
+#PBS -l walltime=20:00:00
+#PBS -j oe
+
+set -euo pipefail
+module load R/4.4.3-2
+cd "${PBS_O_WORKDIR:?PBS_O_WORKDIR is not defined}"
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1
+export VECLIB_MAXIMUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+date -u
+hostname
+printf 'PBS_JOBID=%s\nPWD=%s\n' "${PBS_JOBID:?}" "$PWD"
+Rscript --version
+set +e
+Rscript --vanilla run_completion.R 05
+rc=$?
+set -e
+if [ "$rc" -eq 75 ]; then
+    printf 'Planned pause (75): checkpoints retained; resubmit this same job.\n'
+elif [ "$rc" -ne 0 ]; then
+    printf 'Execution error (%s): checkpoints retained; inspect the log.\n' "$rc"
+fi
+exit "$rc"

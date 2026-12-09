@@ -1,0 +1,13 @@
+WeightedLindley/analysis/
+WeightedLindley/baseline/
+WeightedLindley/ramos/
+WeightedLindley/validation/
+WeightedLindley/results/
+WeightedLindley/figuras/
+WeightedLindley/manuscrito/
+WeightedLindley/locks/
+WeightedLindley/progress/
+WeightedLindley/legacy_source.rds
+*.o[0-9]*
+.Rhistory
+.RData

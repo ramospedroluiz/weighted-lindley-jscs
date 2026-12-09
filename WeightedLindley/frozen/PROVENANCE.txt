@@ -1,0 +1,106 @@
+SOURCE PROVENANCE
+Upstream: fitdistrBayes 0.5.0, Pedro Luiz Ramos, GPL-3.
+Sources supplied by the author; no CRAN download is required.
+Only the transitive dependency closure of fitdistrBayes() and fitcensBayes() is included.
+Function formals and bodies compared identically with the supplied sources.
+Unused plot/print/prediction methods are excluded. No algorithm was replaced.
+fitdistrBayes.R MD5=a6f3fa99b42803fc6a188c70b38be34e
+fitcensBayes.R MD5=90de203be89236bae3c39def5f4cfc08
+model_spec.R MD5=11ccd223c8cd2f5400b0edc35bcdbf3f
+Bundled functions: 96
+%||%
+.cens_control
+.cens_data
+.cens_density
+.cens_exact
+.cens_geometry
+.cens_log_i0_scaled
+.cens_log1mexp_exp
+.cens_logadd
+.cens_logneglog1m
+.cens_mcmc
+.cens_prior
+.cens_rician_survival
+.cens_slice
+.cens_start
+.cens_summarize
+.cens_survival
+.cens_transform
+.cens_truncated
+.fdb_amwg
+.fdb_basic_rhat
+.fdb_build_builtin
+.fdb_build_custom
+.fdb_call_density
+.fdb_call_density_pointwise
+.fdb_call_matching
+.fdb_call_prior
+.fdb_cauchy_quantile_start
+.fdb_check_fixed
+.fdb_custom_bounds
+.fdb_direct_chains
+.fdb_discrete
+.fdb_el_moment_start
+.fdb_el_prior_terms
+.fdb_ess
+.fdb_ess_matrix
+.fdb_exp_positive
+.fdb_extension_moments
+.fdb_extension_propriety
+.fdb_extension_sampler
+.fdb_extension_validate_data
+.fdb_finite_magnitude
+.fdb_frechet_lmoment_start
+.fdb_from_unconstrained
+.fdb_gamma_joint_term
+.fdb_gauss_laguerre
+.fdb_log_contract_equal
+.fdb_log_expm1_positive
+.fdb_log_positive_difference
+.fdb_logsumexp
+.fdb_lomax_lmoment_start
+.fdb_long_draws
+.fdb_merge_control
+.fdb_min_positive
+.fdb_model_name
+.fdb_moment_status
+.fdb_nakagami_moment_start
+.fdb_nbinom_entropy
+.fdb_nonconstant
+.fdb_normalize_name
+.fdb_open_probability
+.fdb_poisson_entropy
+.fdb_polylog2_unit
+.fdb_polylog3_unit
+.fdb_positive_finite
+.fdb_prior_name
+.fdb_rank_normalize
+.fdb_resolve_log_mode
+.fdb_rgamma_positive
+.fdb_rhat
+.fdb_rician_logq_factory
+.fdb_rician_moment_start
+.fdb_safe_scale
+.fdb_sample_lmoments
+.fdb_scalar_count
+.fdb_second_central_moment
+.fdb_slice_chains
+.fdb_slice_one
+.fdb_softplus
+.fdb_split_matrix
+.fdb_stop
+.fdb_student_start
+.fdb_summarize
+.fdb_t_B
+.fdb_to_unconstrained
+.fdb_transform_matrix
+.fdb_valid_log_values
+.fdb_validate_x
+.fdb_warn
+.fdb_weibull_lmoment_start
+.fdb_weighted_lindley_lambda_from_mean
+.fdb_weighted_lindley_log_prior
+.fdb_weighted_lindley_start
+.fdb_with_seed
+fitcensBayes
+fitdistrBayes
